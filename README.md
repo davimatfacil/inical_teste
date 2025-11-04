@@ -1,4 +1,4 @@
-# Titutlo: Jornada de Dados
+# Titulo: Jornada de Dados
 
 Meu README dessa pasta é para guardar os códigos feitos durante a jornada de dados.
 
